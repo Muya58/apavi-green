@@ -29,6 +29,7 @@ Subido por FTP (FileZilla) en un único intento, sin incidencias — los 25 arch
 ✅ Página `casa-leo.html` — en producción, confirmada
 ✅ Dossier PDF — en producción, confirmado, descargable desde la web
 ✅ Enlaces desde `proyectos.html` — en producción, confirmados
+✅ Probada en móvil por el usuario: carga rapidísima
 
 ## Pendiente / a considerar
 - Si el usuario trae más artifacts de proyectos ya diseñados (tipo dossier interactivo), repetir este mismo flujo: página web + versión PDF ligera con el método de recompresión de imágenes.
